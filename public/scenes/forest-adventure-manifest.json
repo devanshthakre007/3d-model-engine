@@ -1,0 +1,30 @@
+{
+  "lessonId": "forest-adventure",
+  "title": "Maya and the Hidden Treasure",
+  "environmentGlb": "/scenes/forest-adventure-environment.glb",
+  "staticObjects": [
+    "ground",
+    "tree_left_1",
+    "tree_left_2",
+    "tree_right_1",
+    "tree_right_2",
+    "tree_back_1",
+    "tree_back_2",
+    "tent",
+    "campfire",
+    "rock_1",
+    "treasure_chest"
+  ],
+  "animatedCharacters": [
+    {
+      "id": "maya",
+      "character": "maya",
+      "position": [
+        -6,
+        0.7,
+        0
+      ]
+    }
+  ],
+  "builtWith": "blender"
+}

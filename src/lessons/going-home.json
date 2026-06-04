@@ -1,0 +1,111 @@
+{
+  "id": "going-home",
+  "title": "3d-story",
+  "subtitle": "An interactive Story Session",
+  "chapters": [
+    {
+      "id": "dawn",
+      "title": "The long journey",
+      "sky": "#E8D5F2",
+      "ground": "#C5E1C5",
+      "fog": "#E8D5F2"
+    },
+    {
+      "id": "plains",
+      "title": "Strange plains",
+      "sky": "#D5E8F2",
+      "ground": "#E8E0D5",
+      "fog": "#D5E8F2"
+    },
+    {
+      "id": "garden",
+      "title": "Floating garden",
+      "sky": "#F2E8D5",
+      "ground": "#E8D5E8",
+      "fog": "#F2E8D5"
+    },
+    {
+      "id": "night",
+      "title": "Under the stars",
+      "sky": "#2D2640",
+      "ground": "#3D3550",
+      "fog": "#2D2640"
+    }
+  ],
+  "story": [
+    {
+      "action": "cameraPan",
+      "from": [0, 2.5, 9],
+      "to": [0, 2, 7],
+      "duration": 2.5
+    },
+    {
+      "action": "speak",
+      "text": "After a very long journey, a little robot sets off on a new path.",
+      "duration": 3
+    },
+    {
+      "action": "chapter",
+      "chapter": "plains",
+      "duration": 1.5
+    },
+    {
+      "action": "cameraPan",
+      "to": [2, 2, 6],
+      "duration": 2
+    },
+    {
+      "action": "walk",
+      "to": [1.5, 0.5, 0],
+      "duration": 2.5
+    },
+    {
+      "action": "speak",
+      "text": "The plains are quiet. Strange shapes float in the pastel air.",
+      "duration": 3
+    },
+    {
+      "action": "look",
+      "direction": "right",
+      "duration": 1
+    },
+    {
+      "action": "chapter",
+      "chapter": "garden",
+      "duration": 1.5
+    },
+    {
+      "action": "wave",
+      "duration": 1.5
+    },
+    {
+      "action": "speak",
+      "text": "Hello? Is anyone out there?",
+      "duration": 2.5
+    },
+    {
+      "action": "chapter",
+      "chapter": "night",
+      "duration": 2
+    },
+    {
+      "action": "cameraPan",
+      "to": [0, 3, 8],
+      "duration": 2.5
+    },
+    {
+      "action": "speak",
+      "text": "Night falls. The stars guide the way forward.",
+      "duration": 3
+    },
+    {
+      "action": "walk",
+      "to": [0, 0.5, 1],
+      "duration": 3
+    },
+    {
+      "action": "wave",
+      "duration": 2
+    }
+  ]
+}

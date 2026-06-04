@@ -1,0 +1,29 @@
+{
+  "lessonId": "dragon-rider-demo",
+  "title": "The Last Dragon Rider",
+  "environmentGlb": "/scenes/dragon-rider-demo-environment.glb",
+  "staticObjects": [
+    "ground"
+  ],
+  "animatedCharacters": [
+    {
+      "id": "dragon",
+      "character": "dragon",
+      "position": [
+        5,
+        1,
+        -2
+      ]
+    },
+    {
+      "id": "rider",
+      "character": "rider",
+      "position": [
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "builtWith": "blender"
+}

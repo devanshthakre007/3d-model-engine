@@ -1,0 +1,23 @@
+{
+  "lessonId": "demo-lesson",
+  "title": "Welcome to the Story Engine",
+  "environmentGlb": "/scenes/demo-lesson-environment.glb",
+  "staticObjects": [
+    "ground",
+    "desk_left",
+    "desk_right",
+    "book_on_desk"
+  ],
+  "animatedCharacters": [
+    {
+      "id": "robot",
+      "character": "robot",
+      "position": [
+        0,
+        0.6,
+        0
+      ]
+    }
+  ],
+  "builtWith": "blender"
+}
